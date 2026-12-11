@@ -5,12 +5,62 @@
       "month": 12,
       "byName": [
         {
+          "name": "กร",
+          "hoursSeen": 14.300000000000002,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 14.300000000000002
+            }
+          ]
+        },
+        {
+          "name": "ต้มยำปลาคัง",
+          "hoursSeen": 13,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 13
+            }
+          ]
+        },
+        {
+          "name": "BANK",
+          "hoursSeen": 9.499999999999998,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 9.499999999999998
+            }
+          ]
+        },
+        {
+          "name": "Flukeey",
+          "hoursSeen": 9.366666666666667,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 9.366666666666667
+            }
+          ]
+        },
+        {
           "name": "Vam",
           "hoursSeen": 9.333333333333334,
           "servers": [
             {
               "category": "mjth",
               "hoursSeen": 9.333333333333334
+            }
+          ]
+        },
+        {
+          "name": "Grave มั้ง",
+          "hoursSeen": 8.933333333333334,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 8.933333333333334
             }
           ]
         },
@@ -25,12 +75,12 @@
           ]
         },
         {
-          "name": "Grave มั้ง",
-          "hoursSeen": 8.933333333333334,
+          "name": "I",
+          "hoursSeen": 7.566666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.933333333333334
+              "hoursSeen": 7.566666666666667
             }
           ]
         },
@@ -56,71 +106,51 @@
         },
         {
           "name": "Best",
-          "hoursSeen": 6.166666666666666,
+          "hoursSeen": 6.6000000000000005,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 6.166666666666666
-            }
-          ]
-        },
-        {
-          "name": "กร",
-          "hoursSeen": 5.8,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 5.8
+              "hoursSeen": 6.6000000000000005
             }
           ]
         },
         {
           "name": "Eaid",
-          "hoursSeen": 5.566666666666666,
+          "hoursSeen": 5.566666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.566666666666666
+              "hoursSeen": 5.566666666666667
             }
           ]
         },
         {
-          "name": "I",
-          "hoursSeen": 4.966666666666667,
+          "name": "TAkuytlak",
+          "hoursSeen": 4.5,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.966666666666667
+              "hoursSeen": 4.5
             }
           ]
         },
         {
-          "name": "BANK",
-          "hoursSeen": 4.866666666666667,
+          "name": "DR.Benze",
+          "hoursSeen": 4.466666666666668,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.866666666666667
-            }
-          ]
-        },
-        {
-          "name": "Flukeey",
-          "hoursSeen": 4.7,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 4.7
+              "hoursSeen": 4.466666666666668
             }
           ]
         },
         {
           "name": "pui",
-          "hoursSeen": 4.433333333333333,
+          "hoursSeen": 4.433333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.433333333333333
+              "hoursSeen": 4.433333333333334
             }
           ]
         },
@@ -135,12 +165,32 @@
           ]
         },
         {
-          "name": "SONG",
-          "hoursSeen": 4.1,
+          "name": "Skew",
+          "hoursSeen": 4.266666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.1
+              "hoursSeen": 4.266666666666667
+            }
+          ]
+        },
+        {
+          "name": "TJ",
+          "hoursSeen": 4.133333333333333,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 4.133333333333333
+            }
+          ]
+        },
+        {
+          "name": "SONG",
+          "hoursSeen": 4.1000000000000005,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 4.1000000000000005
             }
           ]
         },
@@ -153,56 +203,6 @@
               "hoursSeen": 4.066666666666666
             }
           ]
-        },
-        {
-          "name": "DR.Benze",
-          "hoursSeen": 4.033333333333334,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 4.033333333333334
-            }
-          ]
-        },
-        {
-          "name": "TJ",
-          "hoursSeen": 4,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 4
-            }
-          ]
-        },
-        {
-          "name": "Key",
-          "hoursSeen": 3.766666666666666,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 3.766666666666666
-            }
-          ]
-        },
-        {
-          "name": "Admin7777777777",
-          "hoursSeen": 3.7,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 3.7
-            }
-          ]
-        },
-        {
-          "name": "มาร์คม่วง",
-          "hoursSeen": 3.6666666666666665,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 3.6666666666666665
-            }
-          ]
         }
       ]
     },
@@ -212,31 +212,31 @@
       "byName": [
         {
           "name": "TJ",
-          "hoursSeen": 13.533333333333333,
+          "hoursSeen": 13.533333333333335,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.533333333333333
+              "hoursSeen": 13.533333333333335
             }
           ]
         },
         {
           "name": "3455",
-          "hoursSeen": 12,
+          "hoursSeen": 12.000000000000002,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12
+              "hoursSeen": 12.000000000000002
             }
           ]
         },
         {
           "name": "I",
-          "hoursSeen": 11.799999999999999,
+          "hoursSeen": 11.8,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.799999999999999
+              "hoursSeen": 11.8
             }
           ]
         },
@@ -252,11 +252,11 @@
         },
         {
           "name": "Eaid",
-          "hoursSeen": 10.494623655913978,
+          "hoursSeen": 10.49462365591398,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 10.494623655913978
+              "hoursSeen": 10.49462365591398
             }
           ]
         },
@@ -282,11 +282,11 @@
         },
         {
           "name": "Quest",
-          "hoursSeen": 8.1,
+          "hoursSeen": 8.100000000000001,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.1
+              "hoursSeen": 8.100000000000001
             }
           ]
         },
@@ -362,21 +362,21 @@
         },
         {
           "name": "TommyDC",
-          "hoursSeen": 4.833333333333334,
+          "hoursSeen": 4.833333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.833333333333334
+              "hoursSeen": 4.833333333333333
             }
           ]
         },
         {
           "name": "Goody_Smok",
-          "hoursSeen": 4.633333333333334,
+          "hoursSeen": 4.633333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.633333333333334
+              "hoursSeen": 4.633333333333333
             }
           ]
         },
@@ -402,11 +402,11 @@
         },
         {
           "name": "BANK",
-          "hoursSeen": 4.3462365591397845,
+          "hoursSeen": 4.346236559139785,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.3462365591397845
+              "hoursSeen": 4.346236559139785
             }
           ]
         }
@@ -438,11 +438,11 @@
         },
         {
           "name": "TJ",
-          "hoursSeen": 6.6,
+          "hoursSeen": 6.599999999999999,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 6.6
+              "hoursSeen": 6.599999999999999
             }
           ]
         },
@@ -488,11 +488,11 @@
         },
         {
           "name": "Toon'",
-          "hoursSeen": 5.033333333333333,
+          "hoursSeen": 5.033333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.033333333333333
+              "hoursSeen": 5.033333333333334
             }
           ]
         },
@@ -578,11 +578,11 @@
         },
         {
           "name": "หาปิ๊กอยู่",
-          "hoursSeen": 3.6,
+          "hoursSeen": 3.6000000000000005,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.6
+              "hoursSeen": 3.6000000000000005
             }
           ]
         },
@@ -644,11 +644,11 @@
         },
         {
           "name": "Ongza",
-          "hoursSeen": 20.600000000000005,
+          "hoursSeen": 20.6,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.600000000000005
+              "hoursSeen": 20.6
             }
           ]
         },
@@ -664,11 +664,11 @@
         },
         {
           "name": "Eaid",
-          "hoursSeen": 12.500000000000002,
+          "hoursSeen": 12.500000000000004,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12.500000000000002
+              "hoursSeen": 12.500000000000004
             }
           ]
         },
@@ -684,11 +684,11 @@
         },
         {
           "name": "🎙️ ♡ mai",
-          "hoursSeen": 9.533333333333335,
+          "hoursSeen": 9.533333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 9.533333333333335
+              "hoursSeen": 9.533333333333333
             }
           ]
         },
@@ -734,11 +734,11 @@
         },
         {
           "name": "B",
-          "hoursSeen": 7.2666666666666675,
+          "hoursSeen": 7.266666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.2666666666666675
+              "hoursSeen": 7.266666666666667
             }
           ]
         },
@@ -754,11 +754,11 @@
         },
         {
           "name": "A'Cheer",
-          "hoursSeen": 6.866666666666665,
+          "hoursSeen": 6.866666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 6.866666666666665
+              "hoursSeen": 6.866666666666666
             }
           ]
         },
@@ -830,21 +830,21 @@
       "byName": [
         {
           "name": "กร",
-          "hoursSeen": 48.28636363636364,
+          "hoursSeen": 48.286363636363646,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 48.28636363636364
+              "hoursSeen": 48.286363636363646
             }
           ]
         },
         {
           "name": "ᴡɪɴ [ᴄᴋ.ʙᴀɴᴅ]",
-          "hoursSeen": 14.73333333333333,
+          "hoursSeen": 14.733333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 14.73333333333333
+              "hoursSeen": 14.733333333333333
             }
           ]
         },
@@ -870,11 +870,11 @@
         },
         {
           "name": "𝙎𝙊𝙉𝙂",
-          "hoursSeen": 12.233333333333333,
+          "hoursSeen": 12.23333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12.233333333333333
+              "hoursSeen": 12.23333333333333
             }
           ]
         },
@@ -890,31 +890,31 @@
         },
         {
           "name": "night",
-          "hoursSeen": 8.8,
+          "hoursSeen": 8.799999999999999,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.8
+              "hoursSeen": 8.799999999999999
             }
           ]
         },
         {
           "name": "𝙑𝘼𝙈",
-          "hoursSeen": 7.9,
+          "hoursSeen": 7.8999999999999995,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.9
+              "hoursSeen": 7.8999999999999995
             }
           ]
         },
         {
           "name": "por piano",
-          "hoursSeen": 7.666666666666666,
+          "hoursSeen": 7.666666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.666666666666666
+              "hoursSeen": 7.666666666666667
             }
           ]
         },
@@ -930,11 +930,11 @@
         },
         {
           "name": "Mulan",
-          "hoursSeen": 7.533333333333333,
+          "hoursSeen": 7.533333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.533333333333333
+              "hoursSeen": 7.533333333333334
             }
           ]
         },
@@ -1000,11 +1000,11 @@
         },
         {
           "name": "Joy 963",
-          "hoursSeen": 6.200000000000001,
+          "hoursSeen": 6.2,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 6.200000000000001
+              "hoursSeen": 6.2
             }
           ]
         },
@@ -1036,21 +1036,21 @@
       "byName": [
         {
           "name": "🎹",
-          "hoursSeen": 11.596551724137932,
+          "hoursSeen": 11.59655172413793,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.596551724137932
+              "hoursSeen": 11.59655172413793
             }
           ]
         },
         {
           "name": "3455",
-          "hoursSeen": 8.766666666666666,
+          "hoursSeen": 8.766666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.766666666666666
+              "hoursSeen": 8.766666666666667
             }
           ]
         },
@@ -1096,11 +1096,11 @@
         },
         {
           "name": "Anant",
-          "hoursSeen": 5.917341329335332,
+          "hoursSeen": 5.917341329335333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.917341329335332
+              "hoursSeen": 5.917341329335333
             }
           ]
         },
@@ -1136,11 +1136,11 @@
         },
         {
           "name": "ooo",
-          "hoursSeen": 4.166666666666667,
+          "hoursSeen": 4.166666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.166666666666667
+              "hoursSeen": 4.166666666666666
             }
           ]
         },
@@ -1156,11 +1156,11 @@
         },
         {
           "name": "sisi",
-          "hoursSeen": 4.066666666666667,
+          "hoursSeen": 4.066666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.066666666666667
+              "hoursSeen": 4.066666666666666
             }
           ]
         },
@@ -1196,11 +1196,11 @@
         },
         {
           "name": "เสี่ยวหลง เปา",
-          "hoursSeen": 3.6376811594202896,
+          "hoursSeen": 3.63768115942029,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.6376811594202896
+              "hoursSeen": 3.63768115942029
             }
           ]
         },
@@ -1272,11 +1272,11 @@
         },
         {
           "name": "foxz",
-          "hoursSeen": 0.8666666666666666,
+          "hoursSeen": 0.8666666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 0.8666666666666666
+              "hoursSeen": 0.8666666666666667
             }
           ]
         },
@@ -1341,7 +1341,7 @@
           ]
         },
         {
-          "name": "Blerr!!  KFC!!",
+          "name": "AEKFOTO",
           "hoursSeen": 0.4666666666666667,
           "servers": [
             {
@@ -1351,7 +1351,7 @@
           ]
         },
         {
-          "name": "AEKFOTO",
+          "name": "Blerr!!  KFC!!",
           "hoursSeen": 0.4666666666666667,
           "servers": [
             {
@@ -1392,31 +1392,21 @@
         },
         {
           "name": "Poo",
-          "hoursSeen": 0.4,
+          "hoursSeen": 0.39999999999999997,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 0.4
+              "hoursSeen": 0.39999999999999997
             }
           ]
         },
         {
           "name": "Skew",
-          "hoursSeen": 0.3666666666666667,
+          "hoursSeen": 0.36666666666666664,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 0.3666666666666667
-            }
-          ]
-        },
-        {
-          "name": "Foxz",
-          "hoursSeen": 0.3333333333333333,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 0.3333333333333333
+              "hoursSeen": 0.36666666666666664
             }
           ]
         },
@@ -1431,7 +1421,17 @@
           ]
         },
         {
-          "name": "3455",
+          "name": "mute",
+          "hoursSeen": 0.3333333333333333,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "name": "dew",
           "hoursSeen": 0.3333333333333333,
           "servers": [
             {
@@ -1487,7 +1487,7 @@
           ]
         },
         {
-          "name": "AUNG AUNG",
+          "name": "kong",
           "hoursSeen": 1.1,
           "servers": [
             {
@@ -1497,12 +1497,12 @@
           ]
         },
         {
-          "name": "kong",
-          "hoursSeen": 1.0999999999999999,
+          "name": "AUNG AUNG",
+          "hoursSeen": 1.1,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 1.0999999999999999
+              "hoursSeen": 1.1
             }
           ]
         },
@@ -1518,11 +1518,11 @@
         },
         {
           "name": "Cao Cao",
-          "hoursSeen": 0.9666666666666668,
+          "hoursSeen": 0.9666666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 0.9666666666666668
+              "hoursSeen": 0.9666666666666666
             }
           ]
         },
@@ -1557,7 +1557,7 @@
           ]
         },
         {
-          "name": "No NameL",
+          "name": "Qiew",
           "hoursSeen": 0.8,
           "servers": [
             {
@@ -1567,7 +1567,7 @@
           ]
         },
         {
-          "name": "Qiew",
+          "name": "No NameL",
           "hoursSeen": 0.8,
           "servers": [
             {
@@ -1627,7 +1627,7 @@
           ]
         },
         {
-          "name": "Goody",
+          "name": "Confringo",
           "hoursSeen": 0.5333333333333333,
           "servers": [
             {
@@ -1637,7 +1637,7 @@
           ]
         },
         {
-          "name": "Confringo",
+          "name": "Goody",
           "hoursSeen": 0.5333333333333333,
           "servers": [
             {
@@ -1684,11 +1684,11 @@
         },
         {
           "name": "TJ",
-          "hoursSeen": 1.833333333333333,
+          "hoursSeen": 1.8333333333333335,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 1.833333333333333
+              "hoursSeen": 1.8333333333333335
             }
           ]
         },
@@ -1714,11 +1714,11 @@
         },
         {
           "name": "💎Dr.Pig💎彡★💎★彡",
-          "hoursSeen": 1.5666666666666669,
+          "hoursSeen": 1.5666666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 1.5666666666666669
+              "hoursSeen": 1.5666666666666667
             }
           ]
         },
@@ -1734,11 +1734,11 @@
         },
         {
           "name": "TSP",
-          "hoursSeen": 1.1666666666666667,
+          "hoursSeen": 1.1666666666666665,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 1.1666666666666667
+              "hoursSeen": 1.1666666666666665
             }
           ]
         },
@@ -1793,16 +1793,6 @@
           ]
         },
         {
-          "name": "Coolsla",
-          "hoursSeen": 0.9333333333333333,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 0.9333333333333333
-            }
-          ]
-        },
-        {
           "name": "Anant",
           "hoursSeen": 0.9333333333333332,
           "servers": [
@@ -1813,22 +1803,32 @@
           ]
         },
         {
-          "name": "AUNG AUNG",
-          "hoursSeen": 0.8666666666666667,
+          "name": "Coolsla",
+          "hoursSeen": 0.9333333333333332,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 0.8666666666666667
+              "hoursSeen": 0.9333333333333332
+            }
+          ]
+        },
+        {
+          "name": "AUNG AUNG",
+          "hoursSeen": 0.8666666666666666,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 0.8666666666666666
             }
           ]
         },
         {
           "name": "nongfoxz",
-          "hoursSeen": 0.8,
+          "hoursSeen": 0.7999999999999999,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 0.8
+              "hoursSeen": 0.7999999999999999
             }
           ]
         },
@@ -1890,21 +1890,21 @@
         },
         {
           "name": "patriciano",
-          "hoursSeen": 10.054545454545455,
+          "hoursSeen": 10.054545454545453,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 10.054545454545455
+              "hoursSeen": 10.054545454545453
             }
           ]
         },
         {
           "name": "copy guitar blue",
-          "hoursSeen": 8.1,
+          "hoursSeen": 8.100000000000001,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.1
+              "hoursSeen": 8.100000000000001
             }
           ]
         },
@@ -1929,7 +1929,7 @@
           ]
         },
         {
-          "name": "ขวัญใจรถแห่",
+          "name": "Ya keyboard",
           "hoursSeen": 6.1,
           "servers": [
             {
@@ -1939,7 +1939,7 @@
           ]
         },
         {
-          "name": "Ya keyboard",
+          "name": "ขวัญใจรถแห่",
           "hoursSeen": 6.1,
           "servers": [
             {
@@ -1970,51 +1970,51 @@
         },
         {
           "name": "💎มะเต๋ากุงกิง💎",
-          "hoursSeen": 4.8999999999999995,
+          "hoursSeen": 4.9,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.8999999999999995
+              "hoursSeen": 4.9
             }
           ]
         },
         {
           "name": "jessada",
-          "hoursSeen": 4.6,
+          "hoursSeen": 4.6000000000000005,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.6
+              "hoursSeen": 4.6000000000000005
             }
           ]
         },
         {
           "name": "Mute Me Please!!",
-          "hoursSeen": 4.300000000000001,
+          "hoursSeen": 4.3,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.300000000000001
+              "hoursSeen": 4.3
             }
           ]
         },
         {
           "name": "💎彡ᴡɪɴ彡💎",
-          "hoursSeen": 3.8999999999999995,
+          "hoursSeen": 3.9000000000000004,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.8999999999999995
+              "hoursSeen": 3.9000000000000004
             }
           ]
         },
         {
           "name": "Benze",
-          "hoursSeen": 3.7000000000000006,
+          "hoursSeen": 3.7,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.7000000000000006
+              "hoursSeen": 3.7
             }
           ]
         },
@@ -2030,21 +2030,21 @@
         },
         {
           "name": "praewaa",
-          "hoursSeen": 3.5999999999999996,
+          "hoursSeen": 3.6,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.5999999999999996
+              "hoursSeen": 3.6
             }
           ]
         },
         {
           "name": "TJ",
-          "hoursSeen": 3.566666666666667,
+          "hoursSeen": 3.5666666666666664,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.566666666666667
+              "hoursSeen": 3.5666666666666664
             }
           ]
         },
@@ -2096,11 +2096,11 @@
         },
         {
           "name": "Peekaboo💎",
-          "hoursSeen": 20.4,
+          "hoursSeen": 20.400000000000002,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.4
+              "hoursSeen": 20.400000000000002
             }
           ]
         },
@@ -2116,21 +2116,21 @@
         },
         {
           "name": "💎Dr.Cat💎彡★💎★彡",
-          "hoursSeen": 17.666666666666664,
+          "hoursSeen": 17.666666666666668,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.666666666666664
+              "hoursSeen": 17.666666666666668
             }
           ]
         },
         {
           "name": "Anant",
-          "hoursSeen": 14.1,
+          "hoursSeen": 14.099999999999998,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 14.1
+              "hoursSeen": 14.099999999999998
             }
           ]
         },
@@ -2156,11 +2156,11 @@
         },
         {
           "name": "TSP",
-          "hoursSeen": 11.4,
+          "hoursSeen": 11.400000000000002,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.4
+              "hoursSeen": 11.400000000000002
             }
           ]
         },
@@ -2186,11 +2186,11 @@
         },
         {
           "name": "BeLL",
-          "hoursSeen": 9.766666666666667,
+          "hoursSeen": 9.766666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 9.766666666666667
+              "hoursSeen": 9.766666666666666
             }
           ]
         },
@@ -2302,21 +2302,21 @@
         },
         {
           "name": "Dit",
-          "hoursSeen": 27.34005602240896,
+          "hoursSeen": 27.340056022408962,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 27.34005602240896
+              "hoursSeen": 27.340056022408962
             }
           ]
         },
         {
           "name": "Chatchai",
-          "hoursSeen": 26.0781512605042,
+          "hoursSeen": 26.078151260504203,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.0781512605042
+              "hoursSeen": 26.078151260504203
             }
           ]
         },
@@ -2332,11 +2332,11 @@
         },
         {
           "name": "TJ",
-          "hoursSeen": 23.911773741754768,
+          "hoursSeen": 23.911773741754764,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 23.911773741754768
+              "hoursSeen": 23.911773741754764
             }
           ]
         },
@@ -2412,21 +2412,21 @@
         },
         {
           "name": "olms",
-          "hoursSeen": 13.61624649859944,
+          "hoursSeen": 13.616246498599441,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.61624649859944
+              "hoursSeen": 13.616246498599441
             }
           ]
         },
         {
           "name": "Apo",
-          "hoursSeen": 13.600000000000001,
+          "hoursSeen": 13.6,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.600000000000001
+              "hoursSeen": 13.6
             }
           ]
         },
@@ -2442,11 +2442,11 @@
         },
         {
           "name": "ongreen",
-          "hoursSeen": 13.121008403361346,
+          "hoursSeen": 13.121008403361344,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.121008403361346
+              "hoursSeen": 13.121008403361344
             }
           ]
         },
@@ -2488,11 +2488,11 @@
         },
         {
           "name": "Quest",
-          "hoursSeen": 53.599999999999994,
+          "hoursSeen": 53.60000000000001,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 53.599999999999994
+              "hoursSeen": 53.60000000000001
             }
           ]
         },
@@ -2508,11 +2508,11 @@
         },
         {
           "name": "ขวัญใจรถแห่😪🫩",
-          "hoursSeen": 40.70684261974584,
+          "hoursSeen": 40.70684261974585,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 40.70684261974584
+              "hoursSeen": 40.70684261974585
             }
           ]
         },
@@ -2528,31 +2528,31 @@
         },
         {
           "name": "Skew",
-          "hoursSeen": 35.232258064516124,
+          "hoursSeen": 35.23225806451613,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 35.232258064516124
+              "hoursSeen": 35.23225806451613
             }
           ]
         },
         {
           "name": "Dit",
-          "hoursSeen": 34.292082111436955,
+          "hoursSeen": 34.29208211143695,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 34.292082111436955
+              "hoursSeen": 34.29208211143695
             }
           ]
         },
         {
           "name": "TSP",
-          "hoursSeen": 31.777284946236556,
+          "hoursSeen": 31.777284946236563,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 31.777284946236556
+              "hoursSeen": 31.777284946236563
             }
           ]
         },
@@ -2568,11 +2568,11 @@
         },
         {
           "name": "nongfoxz",
-          "hoursSeen": 30.52303274682307,
+          "hoursSeen": 30.523032746823066,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 30.52303274682307
+              "hoursSeen": 30.523032746823066
             }
           ]
         },
@@ -2588,41 +2588,41 @@
         },
         {
           "name": "😏ขวัญใจรถแห่🤔",
-          "hoursSeen": 27.31612903225806,
+          "hoursSeen": 27.316129032258065,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 27.31612903225806
+              "hoursSeen": 27.316129032258065
             }
           ]
         },
         {
           "name": "oxtxto",
-          "hoursSeen": 26.65591397849462,
+          "hoursSeen": 26.655913978494624,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.65591397849462
+              "hoursSeen": 26.655913978494624
             }
           ]
         },
         {
           "name": "เชษฐ์",
-          "hoursSeen": 26.021505376344088,
+          "hoursSeen": 26.021505376344084,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.021505376344088
+              "hoursSeen": 26.021505376344084
             }
           ]
         },
         {
           "name": "olms",
-          "hoursSeen": 25.88602150537634,
+          "hoursSeen": 25.886021505376345,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 25.88602150537634
+              "hoursSeen": 25.886021505376345
             }
           ]
         },
@@ -2684,61 +2684,61 @@
       "byName": [
         {
           "name": "ขวัญใจรถแห่",
-          "hoursSeen": 71.26021505376345,
+          "hoursSeen": 71.26021505376343,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 71.26021505376345
+              "hoursSeen": 71.26021505376343
             }
           ]
         },
         {
           "name": "p",
-          "hoursSeen": 70.38387096774194,
+          "hoursSeen": 70.38387096774196,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 70.38387096774194
+              "hoursSeen": 70.38387096774196
             }
           ]
         },
         {
           "name": "Quest",
-          "hoursSeen": 65.06451612903226,
+          "hoursSeen": 65.06451612903227,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 65.06451612903226
+              "hoursSeen": 65.06451612903227
             }
           ]
         },
         {
           "name": "oxtxto",
-          "hoursSeen": 62.92150537634409,
+          "hoursSeen": 62.921505376344086,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 62.92150537634409
+              "hoursSeen": 62.921505376344086
             }
           ]
         },
         {
           "name": "Anant",
-          "hoursSeen": 59.33333333333333,
+          "hoursSeen": 59.33333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 59.33333333333333
+              "hoursSeen": 59.33333333333334
             }
           ]
         },
         {
           "name": "TSP",
-          "hoursSeen": 56.9,
+          "hoursSeen": 56.900000000000006,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 56.9
+              "hoursSeen": 56.900000000000006
             }
           ]
         },
@@ -2794,11 +2794,11 @@
         },
         {
           "name": "99",
-          "hoursSeen": 41.975268817204295,
+          "hoursSeen": 41.9752688172043,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 41.975268817204295
+              "hoursSeen": 41.9752688172043
             }
           ]
         },
@@ -2814,11 +2814,11 @@
         },
         {
           "name": "nongfoxz",
-          "hoursSeen": 31.444086021505377,
+          "hoursSeen": 31.44408602150537,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 31.444086021505377
+              "hoursSeen": 31.44408602150537
             }
           ]
         },
@@ -2854,21 +2854,21 @@
         },
         {
           "name": "💎ขอปอ💎",
-          "hoursSeen": 28.333333333333336,
+          "hoursSeen": 28.33333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 28.333333333333336
+              "hoursSeen": 28.33333333333333
             }
           ]
         },
         {
           "name": "AEKFOTO",
-          "hoursSeen": 28.16021505376344,
+          "hoursSeen": 28.160215053763437,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 28.16021505376344
+              "hoursSeen": 28.160215053763437
             }
           ]
         },
@@ -2900,21 +2900,21 @@
         },
         {
           "name": "💎focus",
-          "hoursSeen": 48.93440860215053,
+          "hoursSeen": 48.93440860215054,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 48.93440860215053
+              "hoursSeen": 48.93440860215054
             }
           ]
         },
         {
           "name": "ขวัญใจรถแห่",
-          "hoursSeen": 43.966666666666654,
+          "hoursSeen": 43.96666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 43.966666666666654
+              "hoursSeen": 43.96666666666667
             }
           ]
         },
@@ -2950,31 +2950,31 @@
         },
         {
           "name": "oxtxto",
-          "hoursSeen": 31.53333333333333,
+          "hoursSeen": 31.533333333333335,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 31.53333333333333
+              "hoursSeen": 31.533333333333335
             }
           ]
         },
         {
           "name": "TSP",
-          "hoursSeen": 28.599999999999998,
+          "hoursSeen": 28.6,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 28.599999999999998
+              "hoursSeen": 28.6
             }
           ]
         },
         {
           "name": "99",
-          "hoursSeen": 28.566666666666666,
+          "hoursSeen": 28.566666666666663,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 28.566666666666666
+              "hoursSeen": 28.566666666666663
             }
           ]
         },
@@ -3000,11 +3000,11 @@
         },
         {
           "name": "Dit",
-          "hoursSeen": 25.429032258064517,
+          "hoursSeen": 25.429032258064513,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 25.429032258064517
+              "hoursSeen": 25.429032258064513
             }
           ]
         },
@@ -3050,11 +3050,11 @@
         },
         {
           "name": "มือกลองมาใหม่",
-          "hoursSeen": 23.561290322580643,
+          "hoursSeen": 23.561290322580646,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 23.561290322580643
+              "hoursSeen": 23.561290322580646
             }
           ]
         },
@@ -3070,11 +3070,11 @@
         },
         {
           "name": "A'Cheer",
-          "hoursSeen": 22.41075268817204,
+          "hoursSeen": 22.410752688172042,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 22.41075268817204
+              "hoursSeen": 22.410752688172042
             }
           ]
         },
@@ -3116,21 +3116,21 @@
         },
         {
           "name": "Toon'",
-          "hoursSeen": 48.52043010752689,
+          "hoursSeen": 48.520430107526884,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 48.52043010752689
+              "hoursSeen": 48.520430107526884
             }
           ]
         },
         {
           "name": "nongfoxz",
-          "hoursSeen": 41.391397849462365,
+          "hoursSeen": 41.39139784946236,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 41.391397849462365
+              "hoursSeen": 41.39139784946236
             }
           ]
         },
@@ -3176,11 +3176,11 @@
         },
         {
           "name": "Pp",
-          "hoursSeen": 22.39784946236559,
+          "hoursSeen": 22.397849462365592,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 22.39784946236559
+              "hoursSeen": 22.397849462365592
             }
           ]
         },
@@ -3206,11 +3206,11 @@
         },
         {
           "name": "หงส์แดงผู้อหังกา",
-          "hoursSeen": 20.441935483870967,
+          "hoursSeen": 20.441935483870964,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.441935483870967
+              "hoursSeen": 20.441935483870964
             }
           ]
         },
@@ -3236,11 +3236,11 @@
         },
         {
           "name": "FrEE",
-          "hoursSeen": 19.487096774193546,
+          "hoursSeen": 19.48709677419355,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 19.487096774193546
+              "hoursSeen": 19.48709677419355
             }
           ]
         },
@@ -3256,11 +3256,11 @@
         },
         {
           "name": "Fish!   Player",
-          "hoursSeen": 15.399999999999999,
+          "hoursSeen": 15.4,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 15.399999999999999
+              "hoursSeen": 15.4
             }
           ]
         },
@@ -3276,11 +3276,11 @@
         },
         {
           "name": "ภัทร",
-          "hoursSeen": 14.7,
+          "hoursSeen": 14.700000000000001,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 14.7
+              "hoursSeen": 14.700000000000001
             }
           ]
         },
@@ -3332,11 +3332,11 @@
         },
         {
           "name": "oatato",
-          "hoursSeen": 36.26386554621849,
+          "hoursSeen": 36.26386554621848,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 36.26386554621849
+              "hoursSeen": 36.26386554621848
             }
           ]
         },
@@ -3362,11 +3362,11 @@
         },
         {
           "name": "99",
-          "hoursSeen": 31.91689708141321,
+          "hoursSeen": 31.916897081413214,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 31.91689708141321
+              "hoursSeen": 31.916897081413214
             }
           ]
         },
@@ -3382,31 +3382,31 @@
         },
         {
           "name": "Pack",
-          "hoursSeen": 26.238095238095237,
+          "hoursSeen": 26.238095238095234,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.238095238095237
+              "hoursSeen": 26.238095238095234
             }
           ]
         },
         {
           "name": "olms",
-          "hoursSeen": 23.425770308123248,
+          "hoursSeen": 23.42577030812325,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 23.425770308123248
+              "hoursSeen": 23.42577030812325
             }
           ]
         },
         {
           "name": "Nongtar",
-          "hoursSeen": 23.400000000000002,
+          "hoursSeen": 23.4,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 23.400000000000002
+              "hoursSeen": 23.4
             }
           ]
         },
@@ -3442,11 +3442,11 @@
         },
         {
           "name": "hippo",
-          "hoursSeen": 20.376190476190477,
+          "hoursSeen": 20.376190476190473,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.376190476190477
+              "hoursSeen": 20.376190476190473
             }
           ]
         },
@@ -3508,11 +3508,11 @@
       "byName": [
         {
           "name": "ขวัญใจรถแห่",
-          "hoursSeen": 83.81290322580645,
+          "hoursSeen": 83.81290322580647,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 83.81290322580645
+              "hoursSeen": 83.81290322580647
             }
           ]
         },
@@ -3528,11 +3528,11 @@
         },
         {
           "name": "Pack",
-          "hoursSeen": 51.69139784946237,
+          "hoursSeen": 51.691397849462376,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 51.69139784946237
+              "hoursSeen": 51.691397849462376
             }
           ]
         },
@@ -3578,11 +3578,11 @@
         },
         {
           "name": "hippo",
-          "hoursSeen": 41.16666666666667,
+          "hoursSeen": 41.16666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 41.16666666666667
+              "hoursSeen": 41.16666666666666
             }
           ]
         },
@@ -3608,21 +3608,21 @@
         },
         {
           "name": "Skew",
-          "hoursSeen": 31.366666666666667,
+          "hoursSeen": 31.36666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 31.366666666666667
+              "hoursSeen": 31.36666666666667
             }
           ]
         },
         {
           "name": "Norman",
-          "hoursSeen": 28.900000000000006,
+          "hoursSeen": 28.9,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 28.900000000000006
+              "hoursSeen": 28.9
             }
           ]
         },
@@ -3648,31 +3648,31 @@
         },
         {
           "name": "ฟัคยูพาเพลิน",
-          "hoursSeen": 24.46666666666666,
+          "hoursSeen": 24.46666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 24.46666666666666
+              "hoursSeen": 24.46666666666667
             }
           ]
         },
         {
           "name": "ข้าวปุ้น",
-          "hoursSeen": 24.040860215053762,
+          "hoursSeen": 24.040860215053765,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 24.040860215053762
+              "hoursSeen": 24.040860215053765
             }
           ]
         },
         {
           "name": "โดม     เบนซิน",
-          "hoursSeen": 23.133333333333336,
+          "hoursSeen": 23.133333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 23.133333333333336
+              "hoursSeen": 23.133333333333333
             }
           ]
         },
@@ -3724,11 +3724,11 @@
         },
         {
           "name": "TJ",
-          "hoursSeen": 51.61935483870968,
+          "hoursSeen": 51.61935483870969,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 51.61935483870968
+              "hoursSeen": 51.61935483870969
             }
           ]
         },
@@ -3744,41 +3744,41 @@
         },
         {
           "name": "fornor (BASS)",
-          "hoursSeen": 38.06666666666666,
+          "hoursSeen": 38.06666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 38.06666666666666
+              "hoursSeen": 38.06666666666667
             }
           ]
         },
         {
           "name": "ฟัคยูพาเพลิน",
-          "hoursSeen": 37.03333333333334,
+          "hoursSeen": 37.03333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 37.03333333333334
+              "hoursSeen": 37.03333333333333
             }
           ]
         },
         {
           "name": "Confringo",
-          "hoursSeen": 35.86666666666666,
+          "hoursSeen": 35.86666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 35.86666666666666
+              "hoursSeen": 35.86666666666667
             }
           ]
         },
         {
           "name": "oatato",
-          "hoursSeen": 35.078160919540224,
+          "hoursSeen": 35.07816091954023,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 35.078160919540224
+              "hoursSeen": 35.07816091954023
             }
           ]
         },
@@ -3794,41 +3794,41 @@
         },
         {
           "name": "ฝีมือPpoEgoปีศาจ",
-          "hoursSeen": 30.86236559139785,
+          "hoursSeen": 30.862365591397847,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 30.86236559139785
+              "hoursSeen": 30.862365591397847
             }
           ]
         },
         {
           "name": "หงส์แดง⁷⁷ ʸᴺᵂᴬ",
-          "hoursSeen": 30.748275862068965,
+          "hoursSeen": 30.74827586206897,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 30.748275862068965
+              "hoursSeen": 30.74827586206897
             }
           ]
         },
         {
           "name": "อีอ้วนบางบอน",
-          "hoursSeen": 30.700000000000003,
+          "hoursSeen": 30.7,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 30.700000000000003
+              "hoursSeen": 30.7
             }
           ]
         },
         {
           "name": "Pack",
-          "hoursSeen": 30.01271783463107,
+          "hoursSeen": 30.012717834631076,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 30.01271783463107
+              "hoursSeen": 30.012717834631076
             }
           ]
         },
@@ -3940,11 +3940,11 @@
         },
         {
           "name": "Ear",
-          "hoursSeen": 87.43333333333335,
+          "hoursSeen": 87.43333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 87.43333333333335
+              "hoursSeen": 87.43333333333334
             }
           ]
         },
@@ -3980,11 +3980,11 @@
         },
         {
           "name": "nongfoxz",
-          "hoursSeen": 53.83010752688172,
+          "hoursSeen": 53.83010752688173,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 53.83010752688172
+              "hoursSeen": 53.83010752688173
             }
           ]
         },
@@ -4040,11 +4040,11 @@
         },
         {
           "name": "Quest",
-          "hoursSeen": 29.820430107526878,
+          "hoursSeen": 29.820430107526875,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 29.820430107526878
+              "hoursSeen": 29.820430107526875
             }
           ]
         },
@@ -4060,11 +4060,11 @@
         },
         {
           "name": "ongreen",
-          "hoursSeen": 27.3,
+          "hoursSeen": 27.299999999999997,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 27.3
+              "hoursSeen": 27.299999999999997
             }
           ]
         },
@@ -4090,11 +4090,11 @@
         },
         {
           "name": "skew",
-          "hoursSeen": 24.333333333333332,
+          "hoursSeen": 24.33333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 24.333333333333332
+              "hoursSeen": 24.33333333333333
             }
           ]
         },
@@ -4110,11 +4110,11 @@
         },
         {
           "name": "Toon",
-          "hoursSeen": 22.333333333333336,
+          "hoursSeen": 22.333333333333332,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 22.333333333333336
+              "hoursSeen": 22.333333333333332
             }
           ]
         }
@@ -4166,31 +4166,31 @@
         },
         {
           "name": "Skew",
-          "hoursSeen": 37.66075268817204,
+          "hoursSeen": 37.660752688172046,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 37.66075268817204
+              "hoursSeen": 37.660752688172046
             }
           ]
         },
         {
           "name": "Jirayuth_A_",
-          "hoursSeen": 32.66043499511242,
+          "hoursSeen": 32.66043499511241,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 32.66043499511242
+              "hoursSeen": 32.66043499511241
             }
           ]
         },
         {
           "name": "xyz",
-          "hoursSeen": 31.042876344086018,
+          "hoursSeen": 31.042876344086025,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 31.042876344086018
+              "hoursSeen": 31.042876344086025
             }
           ]
         },
@@ -4226,31 +4226,31 @@
         },
         {
           "name": "Toon",
-          "hoursSeen": 18.807722385141737,
+          "hoursSeen": 18.80772238514174,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 18.807722385141737
+              "hoursSeen": 18.80772238514174
             }
           ]
         },
         {
           "name": "Dit",
-          "hoursSeen": 15.946236559139786,
+          "hoursSeen": 15.946236559139784,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 15.946236559139786
+              "hoursSeen": 15.946236559139784
             }
           ]
         },
         {
           "name": "ฟ่าฟ๊อกพาเพลิน",
-          "hoursSeen": 15.42002688172043,
+          "hoursSeen": 15.420026881720432,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 15.42002688172043
+              "hoursSeen": 15.420026881720432
             }
           ]
         },
@@ -4296,11 +4296,11 @@
         },
         {
           "name": "oatato",
-          "hoursSeen": 10.491397849462366,
+          "hoursSeen": 10.491397849462365,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 10.491397849462366
+              "hoursSeen": 10.491397849462365
             }
           ]
         },
@@ -4332,31 +4332,31 @@
       "byName": [
         {
           "name": "ฟ่าฟ๊อกพาเพลิน",
-          "hoursSeen": 38.06666666666666,
+          "hoursSeen": 38.06666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 38.06666666666666
+              "hoursSeen": 38.06666666666667
             }
           ]
         },
         {
           "name": "ควยปุ้น",
-          "hoursSeen": 19.200000000000003,
+          "hoursSeen": 19.200000000000006,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 19.200000000000003
+              "hoursSeen": 19.200000000000006
             }
           ]
         },
         {
           "name": "ไอ่ไลท์",
-          "hoursSeen": 14.337634408602149,
+          "hoursSeen": 14.33763440860215,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 14.337634408602149
+              "hoursSeen": 14.33763440860215
             }
           ]
         },
@@ -4402,11 +4402,11 @@
         },
         {
           "name": "คำเบียวบาดใจ",
-          "hoursSeen": 7.467741935483872,
+          "hoursSeen": 7.46774193548387,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.467741935483872
+              "hoursSeen": 7.46774193548387
             }
           ]
         },
@@ -4442,36 +4442,36 @@
         },
         {
           "name": "PP",
-          "hoursSeen": 4.966666666666667,
+          "hoursSeen": 4.966666666666668,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.966666666666667
+              "hoursSeen": 4.966666666666668
             }
           ]
         },
         {
           "name": "Toon",
-          "hoursSeen": 4.733333333333333,
+          "hoursSeen": 4.733333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.733333333333333
-            }
-          ]
-        },
-        {
-          "name": "moz",
-          "hoursSeen": 4.566666666666667,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 4.566666666666667
+              "hoursSeen": 4.733333333333334
             }
           ]
         },
         {
           "name": "Ordinary Man",
+          "hoursSeen": 4.566666666666666,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 4.566666666666666
+            }
+          ]
+        },
+        {
+          "name": "moz",
           "hoursSeen": 4.566666666666666,
           "servers": [
             {
@@ -4538,31 +4538,31 @@
       "byName": [
         {
           "name": "Gg",
-          "hoursSeen": 39.86666666666668,
+          "hoursSeen": 39.86666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 39.86666666666668
+              "hoursSeen": 39.86666666666667
             }
           ]
         },
         {
           "name": "Skew",
-          "hoursSeen": 36.400000000000006,
+          "hoursSeen": 36.4,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 36.400000000000006
+              "hoursSeen": 36.4
             }
           ]
         },
         {
           "name": "Fujimiya Hiroya",
-          "hoursSeen": 19.400000000000002,
+          "hoursSeen": 19.4,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 19.400000000000002
+              "hoursSeen": 19.4
             }
           ]
         },
@@ -4608,21 +4608,21 @@
         },
         {
           "name": "wiince",
-          "hoursSeen": 12.274193548387094,
+          "hoursSeen": 12.274193548387096,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12.274193548387094
+              "hoursSeen": 12.274193548387096
             }
           ]
         },
         {
           "name": "Toon",
-          "hoursSeen": 11.766666666666666,
+          "hoursSeen": 11.766666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.766666666666666
+              "hoursSeen": 11.766666666666667
             }
           ]
         },
@@ -4658,11 +4658,11 @@
         },
         {
           "name": "หงส์แดงผู้อหังกา",
-          "hoursSeen": 8.766666666666667,
+          "hoursSeen": 8.766666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.766666666666667
+              "hoursSeen": 8.766666666666666
             }
           ]
         },
@@ -4678,21 +4678,21 @@
         },
         {
           "name": "wallaby",
-          "hoursSeen": 7.466666666666666,
+          "hoursSeen": 7.466666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.466666666666666
+              "hoursSeen": 7.466666666666667
             }
           ]
         },
         {
           "name": "oatato",
-          "hoursSeen": 7.4,
+          "hoursSeen": 7.3999999999999995,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.4
+              "hoursSeen": 7.3999999999999995
             }
           ]
         },
@@ -4708,21 +4708,21 @@
         },
         {
           "name": "AEKFOTO",
-          "hoursSeen": 7.233333333333335,
+          "hoursSeen": 7.233333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.233333333333335
+              "hoursSeen": 7.233333333333333
             }
           ]
         },
         {
           "name": "Pwithloy",
-          "hoursSeen": 7.033333333333333,
+          "hoursSeen": 7.033333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.033333333333333
+              "hoursSeen": 7.033333333333334
             }
           ]
         },
@@ -4764,11 +4764,11 @@
         },
         {
           "name": "Dit",
-          "hoursSeen": 9.9,
+          "hoursSeen": 9.899999999999999,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 9.9
+              "hoursSeen": 9.899999999999999
             }
           ]
         },
@@ -4794,11 +4794,11 @@
         },
         {
           "name": "AUNG AUNG",
-          "hoursSeen": 7.333333333333332,
+          "hoursSeen": 7.333333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.333333333333332
+              "hoursSeen": 7.333333333333334
             }
           ]
         },
@@ -4824,11 +4824,11 @@
         },
         {
           "name": "Gg",
-          "hoursSeen": 5.800000000000001,
+          "hoursSeen": 5.799999999999999,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.800000000000001
+              "hoursSeen": 5.799999999999999
             }
           ]
         },
@@ -4854,31 +4854,31 @@
         },
         {
           "name": "ongreen",
-          "hoursSeen": 5.466666666666667,
+          "hoursSeen": 5.466666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.466666666666667
+              "hoursSeen": 5.466666666666666
             }
           ]
         },
         {
           "name": "ANAKIN",
-          "hoursSeen": 5.2666666666666675,
+          "hoursSeen": 5.266666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.2666666666666675
+              "hoursSeen": 5.266666666666667
             }
           ]
         },
         {
           "name": "Quest   1992",
-          "hoursSeen": 5.133333333333334,
+          "hoursSeen": 5.133333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.133333333333334
+              "hoursSeen": 5.133333333333333
             }
           ]
         },
@@ -4904,21 +4904,21 @@
         },
         {
           "name": "wiince",
-          "hoursSeen": 4.4,
+          "hoursSeen": 4.3999999999999995,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.4
+              "hoursSeen": 4.3999999999999995
             }
           ]
         },
         {
           "name": "AEKFOTO",
-          "hoursSeen": 4.2,
+          "hoursSeen": 4.199999999999999,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.2
+              "hoursSeen": 4.199999999999999
             }
           ]
         },
@@ -4980,11 +4980,11 @@
         },
         {
           "name": "Flukie",
-          "hoursSeen": 5.300000000000001,
+          "hoursSeen": 5.3,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.300000000000001
+              "hoursSeen": 5.3
             }
           ]
         },
@@ -5020,11 +5020,11 @@
         },
         {
           "name": "ผู้เฒ่าเต่า",
-          "hoursSeen": 4.833333333333334,
+          "hoursSeen": 4.833333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.833333333333334
+              "hoursSeen": 4.833333333333333
             }
           ]
         },
@@ -5100,31 +5100,31 @@
         },
         {
           "name": "Rew.Strandberg",
-          "hoursSeen": 3.1999999999999997,
+          "hoursSeen": 3.2,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.1999999999999997
+              "hoursSeen": 3.2
             }
           ]
         },
         {
           "name": "PP",
-          "hoursSeen": 3.1333333333333333,
+          "hoursSeen": 3.133333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.1333333333333333
+              "hoursSeen": 3.133333333333333
             }
           ]
         },
         {
           "name": "Kwan",
-          "hoursSeen": 2.933333333333333,
+          "hoursSeen": 2.9333333333333336,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 2.933333333333333
+              "hoursSeen": 2.9333333333333336
             }
           ]
         },
@@ -5186,31 +5186,31 @@
         },
         {
           "name": "NongFoxz eieiei",
-          "hoursSeen": 14.266666666666667,
+          "hoursSeen": 14.26666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 14.266666666666667
+              "hoursSeen": 14.26666666666667
             }
           ]
         },
         {
           "name": "ผู้เฒ่าเต่า",
-          "hoursSeen": 12.666666666666668,
+          "hoursSeen": 12.666666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12.666666666666668
+              "hoursSeen": 12.666666666666666
             }
           ]
         },
         {
           "name": "Gg",
-          "hoursSeen": 12.154022988505744,
+          "hoursSeen": 12.154022988505748,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12.154022988505744
+              "hoursSeen": 12.154022988505748
             }
           ]
         },
@@ -5296,11 +5296,11 @@
         },
         {
           "name": "dtinth",
-          "hoursSeen": 5.966666666666668,
+          "hoursSeen": 5.966666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.966666666666668
+              "hoursSeen": 5.966666666666667
             }
           ]
         },
@@ -5346,11 +5346,11 @@
         },
         {
           "name": "พอเถอะ",
-          "hoursSeen": 5.065591397849462,
+          "hoursSeen": 5.065591397849461,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.065591397849462
+              "hoursSeen": 5.065591397849461
             }
           ]
         }
@@ -5362,41 +5362,41 @@
       "byName": [
         {
           "name": "หนีห่างคีย์zครับ",
-          "hoursSeen": 13.766666666666666,
+          "hoursSeen": 13.766666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.766666666666666
+              "hoursSeen": 13.766666666666667
             }
           ]
         },
         {
           "name": "Drew",
-          "hoursSeen": 13.600000000000001,
+          "hoursSeen": 13.6,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.600000000000001
+              "hoursSeen": 13.6
             }
           ]
         },
         {
           "name": "guiter by Drew",
-          "hoursSeen": 13.433333333333334,
+          "hoursSeen": 13.433333333333332,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.433333333333334
+              "hoursSeen": 13.433333333333332
             }
           ]
         },
         {
           "name": "พอเถอะ",
-          "hoursSeen": 11.2,
+          "hoursSeen": 11.200000000000001,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.2
+              "hoursSeen": 11.200000000000001
             }
           ]
         },
@@ -5412,11 +5412,11 @@
         },
         {
           "name": "oatato",
-          "hoursSeen": 9.866666666666665,
+          "hoursSeen": 9.866666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 9.866666666666665
+              "hoursSeen": 9.866666666666667
             }
           ]
         },
@@ -5482,51 +5482,51 @@
         },
         {
           "name": "Nick",
-          "hoursSeen": 7.433333333333332,
+          "hoursSeen": 7.433333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.433333333333332
+              "hoursSeen": 7.433333333333334
             }
           ]
         },
         {
           "name": "Grqpe",
-          "hoursSeen": 7.4,
+          "hoursSeen": 7.3999999999999995,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.4
+              "hoursSeen": 7.3999999999999995
             }
           ]
         },
         {
           "name": "โจขระเนียม💀",
-          "hoursSeen": 7.033333333333332,
+          "hoursSeen": 7.033333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.033333333333332
+              "hoursSeen": 7.033333333333333
             }
           ]
         },
         {
           "name": "xyz",
-          "hoursSeen": 6.8022988505747115,
+          "hoursSeen": 6.802298850574712,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 6.8022988505747115
+              "hoursSeen": 6.802298850574712
             }
           ]
         },
         {
           "name": "NongFoxz",
-          "hoursSeen": 5.966666666666666,
+          "hoursSeen": 5.966666666666665,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.966666666666666
+              "hoursSeen": 5.966666666666665
             }
           ]
         },
@@ -5542,11 +5542,11 @@
         },
         {
           "name": "Earth",
-          "hoursSeen": 5.8999999999999995,
+          "hoursSeen": 5.9,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.8999999999999995
+              "hoursSeen": 5.9
             }
           ]
         },
@@ -5578,21 +5578,21 @@
         },
         {
           "name": "! ผู้จัดการ•^•",
-          "hoursSeen": 11.033333333333335,
+          "hoursSeen": 11.03333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.033333333333335
+              "hoursSeen": 11.03333333333333
             }
           ]
         },
         {
           "name": "พอเถอะ",
-          "hoursSeen": 8.333333333333332,
+          "hoursSeen": 8.333333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.333333333333332
+              "hoursSeen": 8.333333333333334
             }
           ]
         },
@@ -5628,21 +5628,21 @@
         },
         {
           "name": "Gg",
-          "hoursSeen": 4.333333333333334,
+          "hoursSeen": 4.333333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.333333333333334
+              "hoursSeen": 4.333333333333333
             }
           ]
         },
         {
           "name": "Cocco",
-          "hoursSeen": 4.133333333333334,
+          "hoursSeen": 4.133333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 4.133333333333334
+              "hoursSeen": 4.133333333333333
             }
           ]
         },
@@ -5668,11 +5668,11 @@
         },
         {
           "name": "xyz",
-          "hoursSeen": 3.1999999999999997,
+          "hoursSeen": 3.2,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 3.1999999999999997
+              "hoursSeen": 3.2
             }
           ]
         },
@@ -5718,11 +5718,11 @@
         },
         {
           "name": "zuzu",
-          "hoursSeen": 2.966666666666667,
+          "hoursSeen": 2.9666666666666672,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 2.966666666666667
+              "hoursSeen": 2.9666666666666672
             }
           ]
         },
@@ -5784,11 +5784,11 @@
         },
         {
           "name": "Quest229",
-          "hoursSeen": 13.033333333333335,
+          "hoursSeen": 13.033333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.033333333333335
+              "hoursSeen": 13.033333333333333
             }
           ]
         },
@@ -5814,41 +5814,41 @@
         },
         {
           "name": "พอเถอะ",
-          "hoursSeen": 10.491954022988505,
+          "hoursSeen": 10.491954022988507,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 10.491954022988505
+              "hoursSeen": 10.491954022988507
             }
           ]
         },
         {
           "name": "toon",
-          "hoursSeen": 8.733333333333333,
+          "hoursSeen": 8.733333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.733333333333333
+              "hoursSeen": 8.733333333333334
             }
           ]
         },
         {
           "name": "BeLL",
-          "hoursSeen": 7.766666666666667,
+          "hoursSeen": 7.7666666666666675,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.766666666666667
+              "hoursSeen": 7.7666666666666675
             }
           ]
         },
         {
           "name": "! ผู้จัดการ•^•",
-          "hoursSeen": 7.233333333333333,
+          "hoursSeen": 7.233333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.233333333333333
+              "hoursSeen": 7.233333333333334
             }
           ]
         },
@@ -5904,11 +5904,11 @@
         },
         {
           "name": "zuzu",
-          "hoursSeen": 5.733333333333333,
+          "hoursSeen": 5.733333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 5.733333333333333
+              "hoursSeen": 5.733333333333334
             }
           ]
         },
@@ -5953,7 +5953,7 @@
           ]
         },
         {
-          "name": "NongFox RapThai",
+          "name": "Quest!?",
           "hoursSeen": 4.933333333333334,
           "servers": [
             {
@@ -5963,7 +5963,7 @@
           ]
         },
         {
-          "name": "Quest!?",
+          "name": "NongFox RapThai",
           "hoursSeen": 4.933333333333334,
           "servers": [
             {
@@ -5990,11 +5990,11 @@
         },
         {
           "name": "พอเถอะ",
-          "hoursSeen": 15.689047619047619,
+          "hoursSeen": 15.689047619047617,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 15.689047619047619
+              "hoursSeen": 15.689047619047617
             }
           ]
         },
@@ -6030,11 +6030,11 @@
         },
         {
           "name": "oatato",
-          "hoursSeen": 8.212307692307693,
+          "hoursSeen": 8.212307692307691,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 8.212307692307693
+              "hoursSeen": 8.212307692307691
             }
           ]
         },
@@ -6080,11 +6080,11 @@
         },
         {
           "name": "dtinth",
-          "hoursSeen": 7.64,
+          "hoursSeen": 7.640000000000001,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.64
+              "hoursSeen": 7.640000000000001
             }
           ]
         },
@@ -6100,11 +6100,11 @@
         },
         {
           "name": "Influ",
-          "hoursSeen": 7.48,
+          "hoursSeen": 7.480000000000001,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 7.48
+              "hoursSeen": 7.480000000000001
             }
           ]
         },
@@ -6129,7 +6129,7 @@
           ]
         },
         {
-          "name": "pun pun",
+          "name": "Koong",
           "hoursSeen": 6.838461538461539,
           "servers": [
             {
@@ -6139,7 +6139,7 @@
           ]
         },
         {
-          "name": "Koong",
+          "name": "pun pun",
           "hoursSeen": 6.838461538461539,
           "servers": [
             {
@@ -6206,31 +6206,31 @@
         },
         {
           "name": "dtinth",
-          "hoursSeen": 17.635256410256407,
+          "hoursSeen": 17.63525641025641,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.635256410256407
+              "hoursSeen": 17.63525641025641
             }
           ]
         },
         {
           "name": "Skew",
-          "hoursSeen": 16.2,
+          "hoursSeen": 16.199999999999996,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 16.2
+              "hoursSeen": 16.199999999999996
             }
           ]
         },
         {
           "name": "Dit",
-          "hoursSeen": 15.912136752136753,
+          "hoursSeen": 15.912136752136751,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 15.912136752136753
+              "hoursSeen": 15.912136752136751
             }
           ]
         },
@@ -6246,31 +6246,31 @@
         },
         {
           "name": "Koong",
-          "hoursSeen": 13.032136752136752,
+          "hoursSeen": 13.03213675213675,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 13.032136752136752
+              "hoursSeen": 13.03213675213675
             }
           ]
         },
         {
           "name": "ongreen",
-          "hoursSeen": 12.672136752136753,
+          "hoursSeen": 12.672136752136751,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12.672136752136753
+              "hoursSeen": 12.672136752136751
             }
           ]
         },
         {
           "name": "1",
-          "hoursSeen": 12.646951566951568,
+          "hoursSeen": 12.646951566951566,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12.646951566951568
+              "hoursSeen": 12.646951566951566
             }
           ]
         },
@@ -6286,11 +6286,11 @@
         },
         {
           "name": "ยิ้ม",
-          "hoursSeen": 11.48,
+          "hoursSeen": 11.479999999999997,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.48
+              "hoursSeen": 11.479999999999997
             }
           ]
         },
@@ -6306,11 +6306,11 @@
         },
         {
           "name": "Influ",
-          "hoursSeen": 11.196923076923078,
+          "hoursSeen": 11.196923076923076,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.196923076923078
+              "hoursSeen": 11.196923076923076
             }
           ]
         },
@@ -6326,21 +6326,21 @@
         },
         {
           "name": "Petch.jpx",
-          "hoursSeen": 11,
+          "hoursSeen": 10.999999999999998,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11
+              "hoursSeen": 10.999999999999998
             }
           ]
         },
         {
           "name": "JuDrummer",
-          "hoursSeen": 10.500128205128206,
+          "hoursSeen": 10.500128205128204,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 10.500128205128206
+              "hoursSeen": 10.500128205128204
             }
           ]
         },
@@ -6392,31 +6392,31 @@
       "byName": [
         {
           "name": "Petch.jpx",
-          "hoursSeen": 57.80769230769231,
+          "hoursSeen": 57.807692307692314,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 57.80769230769231
+              "hoursSeen": 57.807692307692314
             }
           ]
         },
         {
           "name": "ยิ้ม",
-          "hoursSeen": 50.81494252873563,
+          "hoursSeen": 50.814942528735635,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 50.81494252873563
+              "hoursSeen": 50.814942528735635
             }
           ]
         },
         {
           "name": "Rin STFU",
-          "hoursSeen": 39.800147783251234,
+          "hoursSeen": 39.80014778325124,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 39.800147783251234
+              "hoursSeen": 39.80014778325124
             }
           ]
         },
@@ -6462,31 +6462,31 @@
         },
         {
           "name": "พอเถอะ",
-          "hoursSeen": 12.713333333333331,
+          "hoursSeen": 12.713333333333335,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 12.713333333333331
+              "hoursSeen": 12.713333333333335
             }
           ]
         },
         {
           "name": "Dit",
-          "hoursSeen": 11.666666666666664,
+          "hoursSeen": 11.666666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.666666666666664
+              "hoursSeen": 11.666666666666666
             }
           ]
         },
         {
           "name": "I na hnung hee",
-          "hoursSeen": 11.333333333333334,
+          "hoursSeen": 11.333333333333332,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.333333333333334
+              "hoursSeen": 11.333333333333332
             }
           ]
         },
@@ -6522,11 +6522,11 @@
         },
         {
           "name": "ongreen",
-          "hoursSeen": 10.120000000000001,
+          "hoursSeen": 10.12,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 10.120000000000001
+              "hoursSeen": 10.12
             }
           ]
         },
@@ -6618,91 +6618,91 @@
         },
         {
           "name": "forddakp",
-          "hoursSeen": 56.4183908045977,
+          "hoursSeen": 56.418390804597706,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 56.4183908045977
+              "hoursSeen": 56.418390804597706
             }
           ]
         },
         {
           "name": "Ordinary Man",
-          "hoursSeen": 46.40205254515599,
+          "hoursSeen": 46.402052545155996,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 46.40205254515599
+              "hoursSeen": 46.402052545155996
             }
           ]
         },
         {
           "name": "ข้าวปุ้น",
-          "hoursSeen": 40.44187192118227,
+          "hoursSeen": 40.441871921182276,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 40.44187192118227
+              "hoursSeen": 40.441871921182276
             }
           ]
         },
         {
           "name": "pOly",
-          "hoursSeen": 37.46666666666666,
+          "hoursSeen": 37.46666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 37.46666666666666
+              "hoursSeen": 37.46666666666667
             }
           ]
         },
         {
           "name": "oatato",
-          "hoursSeen": 35.535057471264366,
+          "hoursSeen": 35.53505747126437,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 35.535057471264366
+              "hoursSeen": 35.53505747126437
             }
           ]
         },
         {
           "name": "xyz",
-          "hoursSeen": 31.521662245800172,
+          "hoursSeen": 31.521662245800176,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 31.521662245800172
+              "hoursSeen": 31.521662245800176
             }
           ]
         },
         {
           "name": "Rin STFU",
-          "hoursSeen": 31.1,
+          "hoursSeen": 31.099999999999998,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 31.1
+              "hoursSeen": 31.099999999999998
             }
           ]
         },
         {
           "name": "x.ercise",
-          "hoursSeen": 29.425925925925924,
+          "hoursSeen": 29.42592592592592,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 29.425925925925924
+              "hoursSeen": 29.42592592592592
             }
           ]
         },
         {
           "name": "047470",
-          "hoursSeen": 28.123754789272024,
+          "hoursSeen": 28.123754789272027,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 28.123754789272024
+              "hoursSeen": 28.123754789272027
             }
           ]
         },
@@ -6738,21 +6738,21 @@
         },
         {
           "name": "LAB",
-          "hoursSeen": 22.812643678160917,
+          "hoursSeen": 22.81264367816092,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 22.812643678160917
+              "hoursSeen": 22.81264367816092
             }
           ]
         },
         {
           "name": "Gg",
-          "hoursSeen": 22.13333333333334,
+          "hoursSeen": 22.133333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 22.13333333333334
+              "hoursSeen": 22.133333333333333
             }
           ]
         },
@@ -6778,21 +6778,21 @@
         },
         {
           "name": "Toon",
-          "hoursSeen": 17.892209450830144,
+          "hoursSeen": 17.89220945083014,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.892209450830144
+              "hoursSeen": 17.89220945083014
             }
           ]
         },
         {
           "name": "พอเถอะ",
-          "hoursSeen": 17.04227742759445,
+          "hoursSeen": 17.042277427594446,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.04227742759445
+              "hoursSeen": 17.042277427594446
             }
           ]
         }
@@ -6834,41 +6834,41 @@
         },
         {
           "name": "x.ercise",
-          "hoursSeen": 32.0564039408867,
+          "hoursSeen": 32.056403940886696,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 32.0564039408867
+              "hoursSeen": 32.056403940886696
             }
           ]
         },
         {
           "name": "pOly",
-          "hoursSeen": 26.3816091954023,
+          "hoursSeen": 26.381609195402298,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.3816091954023
+              "hoursSeen": 26.381609195402298
             }
           ]
         },
         {
           "name": "oatato",
-          "hoursSeen": 22.245721583652617,
+          "hoursSeen": 22.245721583652614,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 22.245721583652617
+              "hoursSeen": 22.245721583652614
             }
           ]
         },
         {
           "name": "Grqpe",
-          "hoursSeen": 20.771428571428572,
+          "hoursSeen": 20.771428571428576,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.771428571428572
+              "hoursSeen": 20.771428571428576
             }
           ]
         },
@@ -6894,31 +6894,31 @@
         },
         {
           "name": "A",
-          "hoursSeen": 17.414285714285718,
+          "hoursSeen": 17.414285714285715,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.414285714285718
+              "hoursSeen": 17.414285714285715
             }
           ]
         },
         {
           "name": "ดอเลาะห์  ลอมาเย",
-          "hoursSeen": 17.23448275862069,
+          "hoursSeen": 17.234482758620693,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.23448275862069
+              "hoursSeen": 17.234482758620693
             }
           ]
         },
         {
           "name": "Gg",
-          "hoursSeen": 17.140229885057472,
+          "hoursSeen": 17.140229885057483,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.140229885057472
+              "hoursSeen": 17.140229885057483
             }
           ]
         },
@@ -6934,11 +6934,11 @@
         },
         {
           "name": "ongreen",
-          "hoursSeen": 16.59564860426929,
+          "hoursSeen": 16.595648604269293,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 16.59564860426929
+              "hoursSeen": 16.595648604269293
             }
           ]
         },
@@ -6964,21 +6964,21 @@
         },
         {
           "name": "ข้าวปุ้น",
-          "hoursSeen": 15.798522167487683,
+          "hoursSeen": 15.798522167487686,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 15.798522167487683
+              "hoursSeen": 15.798522167487686
             }
           ]
         },
         {
           "name": "Kan",
-          "hoursSeen": 14.678981937602629,
+          "hoursSeen": 14.678981937602625,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 14.678981937602629
+              "hoursSeen": 14.678981937602625
             }
           ]
         },
@@ -6994,11 +6994,11 @@
         },
         {
           "name": "047470",
-          "hoursSeen": 14.545977011494253,
+          "hoursSeen": 14.545977011494251,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 14.545977011494253
+              "hoursSeen": 14.545977011494251
             }
           ]
         }
@@ -7010,51 +7010,51 @@
       "byName": [
         {
           "name": "Petch.jpx",
-          "hoursSeen": 163.06666666666663,
+          "hoursSeen": 163.0666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 163.06666666666663
+              "hoursSeen": 163.0666666666666
             }
           ]
         },
         {
           "name": "AEKFOTO",
-          "hoursSeen": 50.17701149425288,
+          "hoursSeen": 50.177011494252866,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 50.17701149425288
+              "hoursSeen": 50.177011494252866
             }
           ]
         },
         {
           "name": "A",
-          "hoursSeen": 30.9989247311828,
+          "hoursSeen": 30.99892473118279,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 30.9989247311828
+              "hoursSeen": 30.99892473118279
             }
           ]
         },
         {
           "name": "Gg",
-          "hoursSeen": 29.600000000000005,
+          "hoursSeen": 29.6,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 29.600000000000005
+              "hoursSeen": 29.6
             }
           ]
         },
         {
           "name": "Grqpe",
-          "hoursSeen": 26.162143121987388,
+          "hoursSeen": 26.16214312198739,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.162143121987388
+              "hoursSeen": 26.16214312198739
             }
           ]
         },
@@ -7070,11 +7070,11 @@
         },
         {
           "name": "! ผู้จัดการ •^•",
-          "hoursSeen": 19.6,
+          "hoursSeen": 19.600000000000005,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 19.6
+              "hoursSeen": 19.600000000000005
             }
           ]
         },
@@ -7090,21 +7090,21 @@
         },
         {
           "name": "พอเถอะ",
-          "hoursSeen": 15.73333333333333,
+          "hoursSeen": 15.733333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 15.73333333333333
+              "hoursSeen": 15.733333333333334
             }
           ]
         },
         {
           "name": "AemIT",
-          "hoursSeen": 15.16009852216749,
+          "hoursSeen": 15.160098522167488,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 15.16009852216749
+              "hoursSeen": 15.160098522167488
             }
           ]
         },
@@ -7120,31 +7120,31 @@
         },
         {
           "name": "Koong",
-          "hoursSeen": 11.782758620689656,
+          "hoursSeen": 11.782758620689654,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.782758620689656
+              "hoursSeen": 11.782758620689654
             }
           ]
         },
         {
           "name": "Dit",
-          "hoursSeen": 11.545977011494251,
+          "hoursSeen": 11.545977011494255,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.545977011494251
+              "hoursSeen": 11.545977011494255
             }
           ]
         },
         {
           "name": "Pun Pun",
-          "hoursSeen": 11.149425287356323,
+          "hoursSeen": 11.14942528735632,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 11.149425287356323
+              "hoursSeen": 11.14942528735632
             }
           ]
         },
@@ -7160,21 +7160,21 @@
         },
         {
           "name": "ED",
-          "hoursSeen": 10.881609195402298,
+          "hoursSeen": 10.8816091954023,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 10.881609195402298
+              "hoursSeen": 10.8816091954023
             }
           ]
         },
         {
           "name": "NP.",
-          "hoursSeen": 10.573809523809524,
+          "hoursSeen": 10.573809523809523,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 10.573809523809524
+              "hoursSeen": 10.573809523809523
             }
           ]
         },
@@ -7190,11 +7190,11 @@
         },
         {
           "name": "dtinth",
-          "hoursSeen": 9.9,
+          "hoursSeen": 9.899999999999999,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 9.9
+              "hoursSeen": 9.899999999999999
             }
           ]
         },
@@ -12161,21 +12161,21 @@
       "byName": [
         {
           "name": "กร",
-          "hoursSeen": 91.1645091467672,
+          "hoursSeen": 99.66450914676722,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 91.1645091467672
+              "hoursSeen": 99.66450914676722
             }
           ]
         },
         {
           "name": "TJ",
-          "hoursSeen": 70.73333333333333,
+          "hoursSeen": 70.86666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 70.73333333333333
+              "hoursSeen": 70.86666666666666
             }
           ]
         },
@@ -12241,11 +12241,11 @@
         },
         {
           "name": "💎Dr.Cat💎彡★💎★彡",
-          "hoursSeen": 30.610694652673658,
+          "hoursSeen": 30.610694652673665,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 30.610694652673658
+              "hoursSeen": 30.610694652673665
             }
           ]
         },
@@ -12266,6 +12266,16 @@
             {
               "category": "mjth",
               "hoursSeen": 29.10350877192983
+            }
+          ]
+        },
+        {
+          "name": "I",
+          "hoursSeen": 28.533333333333335,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 28.533333333333335
             }
           ]
         },
@@ -12291,31 +12301,21 @@
         },
         {
           "name": "Best",
-          "hoursSeen": 27.105376344086018,
+          "hoursSeen": 27.538709677419355,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 27.105376344086018
-            }
-          ]
-        },
-        {
-          "name": "I",
-          "hoursSeen": 25.93333333333333,
-          "servers": [
-            {
-              "category": "mjth",
-              "hoursSeen": 25.93333333333333
+              "hoursSeen": 27.538709677419355
             }
           ]
         },
         {
           "name": "3455",
-          "hoursSeen": 24.43333333333333,
+          "hoursSeen": 24.433333333333337,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 24.43333333333333
+              "hoursSeen": 24.433333333333337
             }
           ]
         },
@@ -12331,31 +12331,31 @@
         },
         {
           "name": "Skew",
-          "hoursSeen": 21.866666666666667,
+          "hoursSeen": 23.133333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 21.866666666666667
+              "hoursSeen": 23.133333333333333
             }
           ]
         },
         {
           "name": "Ongza",
-          "hoursSeen": 20.600000000000005,
+          "hoursSeen": 20.6,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.600000000000005
+              "hoursSeen": 20.6
             }
           ]
         },
         {
           "name": "Peekaboo💎",
-          "hoursSeen": 20.4,
+          "hoursSeen": 20.400000000000002,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.4
+              "hoursSeen": 20.400000000000002
             }
           ]
         },
@@ -12371,31 +12371,31 @@
         },
         {
           "name": "Tezz",
-          "hoursSeen": 19.566666666666663,
+          "hoursSeen": 19.566666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 19.566666666666663
+              "hoursSeen": 19.566666666666666
             }
           ]
         },
         {
           "name": "AEKFOTO",
-          "hoursSeen": 19.008045977011495,
+          "hoursSeen": 19.00804597701149,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 19.008045977011495
+              "hoursSeen": 19.00804597701149
             }
           ]
         },
         {
           "name": "TSP",
-          "hoursSeen": 18.066666666666666,
+          "hoursSeen": 18.06666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 18.066666666666666
+              "hoursSeen": 18.06666666666667
             }
           ]
         },
@@ -12431,21 +12431,31 @@
         },
         {
           "name": "ᴡɪɴ [ᴄᴋ.ʙᴀɴᴅ]",
-          "hoursSeen": 17.366666666666664,
+          "hoursSeen": 17.366666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.366666666666664
+              "hoursSeen": 17.366666666666667
             }
           ]
         },
         {
           "name": "🎙️ ♡ mai",
-          "hoursSeen": 16.7394141638858,
+          "hoursSeen": 16.739414163885797,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 16.7394141638858
+              "hoursSeen": 16.739414163885797
+            }
+          ]
+        },
+        {
+          "name": "Goody",
+          "hoursSeen": 16.595238095238095,
+          "servers": [
+            {
+              "category": "mjth",
+              "hoursSeen": 16.595238095238095
             }
           ]
         }
@@ -12456,11 +12466,11 @@
       "byName": [
         {
           "name": "ขวัญใจรถแห่",
-          "hoursSeen": 425.11397849462367,
+          "hoursSeen": 425.1139784946236,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 425.11397849462367
+              "hoursSeen": 425.1139784946236
             }
           ]
         },
@@ -12536,21 +12546,21 @@
         },
         {
           "name": "💎มีEgoเลยโชวโง่",
-          "hoursSeen": 239.4849100930695,
+          "hoursSeen": 239.48491009306952,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 239.4849100930695
+              "hoursSeen": 239.48491009306952
             }
           ]
         },
         {
           "name": "xyz",
-          "hoursSeen": 233.68126920122887,
+          "hoursSeen": 233.68126920122884,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 233.68126920122887
+              "hoursSeen": 233.68126920122884
             }
           ]
         },
@@ -12696,11 +12706,11 @@
         },
         {
           "name": "ภัทร",
-          "hoursSeen": 122.98202764976958,
+          "hoursSeen": 122.98202764976959,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 122.98202764976958
+              "hoursSeen": 122.98202764976959
             }
           ]
         },
@@ -12716,11 +12726,11 @@
         },
         {
           "name": "Jirayuth_A_",
-          "hoursSeen": 120.7835532746823,
+          "hoursSeen": 120.78355327468232,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 120.7835532746823
+              "hoursSeen": 120.78355327468232
             }
           ]
         },
@@ -12756,31 +12766,31 @@
         },
         {
           "name": "Ear",
-          "hoursSeen": 105.76666666666668,
+          "hoursSeen": 105.76666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 105.76666666666668
+              "hoursSeen": 105.76666666666667
             }
           ]
         },
         {
           "name": "hippo",
-          "hoursSeen": 101.45105606758835,
+          "hoursSeen": 101.45105606758833,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 101.45105606758835
+              "hoursSeen": 101.45105606758833
             }
           ]
         },
         {
           "name": "Anant",
-          "hoursSeen": 100.67496159754224,
+          "hoursSeen": 100.67496159754225,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 100.67496159754224
+              "hoursSeen": 100.67496159754225
             }
           ]
         },
@@ -12816,11 +12826,11 @@
         },
         {
           "name": "Gg",
-          "hoursSeen": 77.40645161290324,
+          "hoursSeen": 77.40645161290323,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 77.40645161290324
+              "hoursSeen": 77.40645161290323
             }
           ]
         },
@@ -12946,11 +12956,11 @@
         },
         {
           "name": "ฟัคยูพาเพลิน",
-          "hoursSeen": 61.50000000000001,
+          "hoursSeen": 61.5,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 61.50000000000001
+              "hoursSeen": 61.5
             }
           ]
         },
@@ -12986,11 +12996,11 @@
         },
         {
           "name": "AEMIT",
-          "hoursSeen": 57.313978494623655,
+          "hoursSeen": 57.31397849462365,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 57.313978494623655
+              "hoursSeen": 57.31397849462365
             }
           ]
         },
@@ -13046,11 +13056,11 @@
         },
         {
           "name": "ฟ่าฟ๊อกพาเพลิน",
-          "hoursSeen": 53.486693548387095,
+          "hoursSeen": 53.4866935483871,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 53.486693548387095
+              "hoursSeen": 53.4866935483871
             }
           ]
         },
@@ -13076,11 +13086,11 @@
         },
         {
           "name": "💎focus",
-          "hoursSeen": 48.93440860215053,
+          "hoursSeen": 48.93440860215054,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 48.93440860215053
+              "hoursSeen": 48.93440860215054
             }
           ]
         },
@@ -13116,21 +13126,21 @@
         },
         {
           "name": "ขวัญใจรถแห่😪🫩",
-          "hoursSeen": 40.70684261974584,
+          "hoursSeen": 40.70684261974585,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 40.70684261974584
+              "hoursSeen": 40.70684261974585
             }
           ]
         },
         {
           "name": "ก้องรอป้อนนม",
-          "hoursSeen": 40.53901689708141,
+          "hoursSeen": 40.53901689708142,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 40.53901689708141
+              "hoursSeen": 40.53901689708142
             }
           ]
         },
@@ -13176,11 +13186,11 @@
         },
         {
           "name": "fornor (BASS)",
-          "hoursSeen": 38.56666666666666,
+          "hoursSeen": 38.56666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 38.56666666666666
+              "hoursSeen": 38.56666666666667
             }
           ]
         },
@@ -13216,11 +13226,11 @@
         },
         {
           "name": "น้องฟ้อก",
-          "hoursSeen": 36.46021505376344,
+          "hoursSeen": 36.460215053763434,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 36.46021505376344
+              "hoursSeen": 36.460215053763434
             }
           ]
         },
@@ -13236,31 +13246,31 @@
         },
         {
           "name": "Confringo",
-          "hoursSeen": 35.86666666666666,
+          "hoursSeen": 35.86666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 35.86666666666666
+              "hoursSeen": 35.86666666666667
             }
           ]
         },
         {
           "name": "อังเคิ่ลมีนนนนน่",
-          "hoursSeen": 34.99243697478991,
+          "hoursSeen": 34.99243697478992,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 34.99243697478991
+              "hoursSeen": 34.99243697478992
             }
           ]
         },
         {
           "name": "skew",
-          "hoursSeen": 34.991397849462366,
+          "hoursSeen": 34.99139784946236,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 34.991397849462366
+              "hoursSeen": 34.99139784946236
             }
           ]
         },
@@ -13296,11 +13306,11 @@
         },
         {
           "name": "Shawn",
-          "hoursSeen": 33.72688172043011,
+          "hoursSeen": 33.7268817204301,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 33.72688172043011
+              "hoursSeen": 33.7268817204301
             }
           ]
         },
@@ -13316,11 +13326,11 @@
         },
         {
           "name": "Norman",
-          "hoursSeen": 32.06666666666668,
+          "hoursSeen": 32.06666666666666,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 32.06666666666668
+              "hoursSeen": 32.06666666666666
             }
           ]
         },
@@ -13346,11 +13356,11 @@
         },
         {
           "name": "ควยปุ้น",
-          "hoursSeen": 30.067741935483873,
+          "hoursSeen": 30.067741935483877,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 30.067741935483873
+              "hoursSeen": 30.067741935483877
             }
           ]
         },
@@ -13416,21 +13426,21 @@
         },
         {
           "name": "ผู้เฒ่าเต่า",
-          "hoursSeen": 27.326881720430105,
+          "hoursSeen": 27.32688172043011,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 27.326881720430105
+              "hoursSeen": 27.32688172043011
             }
           ]
         },
         {
           "name": "😏ขวัญใจรถแห่🤔",
-          "hoursSeen": 27.31612903225806,
+          "hoursSeen": 27.316129032258065,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 27.31612903225806
+              "hoursSeen": 27.316129032258065
             }
           ]
         },
@@ -13456,31 +13466,31 @@
         },
         {
           "name": "เชษฐ์",
-          "hoursSeen": 26.202457757296468,
+          "hoursSeen": 26.202457757296465,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.202457757296468
+              "hoursSeen": 26.202457757296465
             }
           ]
         },
         {
           "name": "Chatchai",
-          "hoursSeen": 26.0781512605042,
+          "hoursSeen": 26.078151260504203,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.0781512605042
+              "hoursSeen": 26.078151260504203
             }
           ]
         },
         {
           "name": "แอ๊บแอ๊ว<3",
-          "hoursSeen": 25.806451612903228,
+          "hoursSeen": 25.806451612903224,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 25.806451612903228
+              "hoursSeen": 25.806451612903224
             }
           ]
         },
@@ -13536,11 +13546,11 @@
         },
         {
           "name": "1",
-          "hoursSeen": 25.153763440860217,
+          "hoursSeen": 25.153763440860214,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 25.153763440860217
+              "hoursSeen": 25.153763440860214
             }
           ]
         },
@@ -13586,21 +13596,21 @@
         },
         {
           "name": "CoolSla",
-          "hoursSeen": 24.576612903225808,
+          "hoursSeen": 24.576612903225804,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 24.576612903225808
+              "hoursSeen": 24.576612903225804
             }
           ]
         },
         {
           "name": "💎AEMIT💎",
-          "hoursSeen": 23.699999999999996,
+          "hoursSeen": 23.7,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 23.699999999999996
+              "hoursSeen": 23.7
             }
           ]
         },
@@ -13626,11 +13636,11 @@
         },
         {
           "name": "โดม     เบนซิน",
-          "hoursSeen": 23.133333333333336,
+          "hoursSeen": 23.133333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 23.133333333333336
+              "hoursSeen": 23.133333333333333
             }
           ]
         },
@@ -13666,11 +13676,11 @@
         },
         {
           "name": "SNAX",
-          "hoursSeen": 22.40783410138249,
+          "hoursSeen": 22.407834101382488,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 22.40783410138249
+              "hoursSeen": 22.407834101382488
             }
           ]
         },
@@ -13696,21 +13706,21 @@
         },
         {
           "name": "best",
-          "hoursSeen": 21.695238095238093,
+          "hoursSeen": 21.695238095238096,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 21.695238095238093
+              "hoursSeen": 21.695238095238096
             }
           ]
         },
         {
           "name": "สะมะเต๋า💎กุงกิง",
-          "hoursSeen": 21.631182795698926,
+          "hoursSeen": 21.631182795698923,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 21.631182795698926
+              "hoursSeen": 21.631182795698923
             }
           ]
         },
@@ -13766,11 +13776,11 @@
         },
         {
           "name": "trump",
-          "hoursSeen": 20.060495165808256,
+          "hoursSeen": 20.060495165808263,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.060495165808256
+              "hoursSeen": 20.060495165808263
             }
           ]
         },
@@ -13806,11 +13816,11 @@
         },
         {
           "name": "Fujimiya Hiroya",
-          "hoursSeen": 19.400000000000002,
+          "hoursSeen": 19.4,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 19.400000000000002
+              "hoursSeen": 19.4
             }
           ]
         },
@@ -13846,21 +13856,21 @@
         },
         {
           "name": "pui",
-          "hoursSeen": 19.099999999999998,
+          "hoursSeen": 19.1,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 19.099999999999998
+              "hoursSeen": 19.1
             }
           ]
         },
         {
           "name": "อ.ไม้ร่ม  ชมแจม",
-          "hoursSeen": 18.933333333333334,
+          "hoursSeen": 18.93333333333333,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 18.933333333333334
+              "hoursSeen": 18.93333333333333
             }
           ]
         },
@@ -13926,11 +13936,11 @@
         },
         {
           "name": "🅿️",
-          "hoursSeen": 18.466666666666665,
+          "hoursSeen": 18.46666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 18.466666666666665
+              "hoursSeen": 18.46666666666667
             }
           ]
         },
@@ -13966,11 +13976,11 @@
         },
         {
           "name": "มะยงชิด",
-          "hoursSeen": 17.875268817204304,
+          "hoursSeen": 17.8752688172043,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.875268817204304
+              "hoursSeen": 17.8752688172043
             }
           ]
         },
@@ -13986,11 +13996,11 @@
         },
         {
           "name": "Dear",
-          "hoursSeen": 17.824731182795695,
+          "hoursSeen": 17.8247311827957,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.824731182795695
+              "hoursSeen": 17.8247311827957
             }
           ]
         },
@@ -14066,11 +14076,11 @@
         },
         {
           "name": "Fish!   Player",
-          "hoursSeen": 17.43333333333333,
+          "hoursSeen": 17.433333333333334,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.43333333333333
+              "hoursSeen": 17.433333333333334
             }
           ]
         },
@@ -14086,11 +14096,11 @@
         },
         {
           "name": "💎",
-          "hoursSeen": 17.261904761904763,
+          "hoursSeen": 17.261904761904766,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.261904761904763
+              "hoursSeen": 17.261904761904766
             }
           ]
         },
@@ -14106,11 +14116,11 @@
         },
         {
           "name": "FORNOR",
-          "hoursSeen": 16.833333333333332,
+          "hoursSeen": 16.833333333333336,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 16.833333333333332
+              "hoursSeen": 16.833333333333336
             }
           ]
         },
@@ -14126,11 +14136,11 @@
         },
         {
           "name": "Pwithloy",
-          "hoursSeen": 16.599999999999998,
+          "hoursSeen": 16.6,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 16.599999999999998
+              "hoursSeen": 16.6
             }
           ]
         },
@@ -14201,11 +14211,11 @@
         },
         {
           "name": "Dit",
-          "hoursSeen": 106.73379478758788,
+          "hoursSeen": 106.7337947875879,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 106.73379478758788
+              "hoursSeen": 106.7337947875879
             }
           ]
         },
@@ -14241,11 +14251,11 @@
         },
         {
           "name": "ongreen",
-          "hoursSeen": 87.45276030482928,
+          "hoursSeen": 87.45276030482927,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 87.45276030482928
+              "hoursSeen": 87.45276030482927
             }
           ]
         },
@@ -14261,11 +14271,11 @@
         },
         {
           "name": "Grqpe",
-          "hoursSeen": 85.34161767042745,
+          "hoursSeen": 85.34161767042748,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 85.34161767042745
+              "hoursSeen": 85.34161767042748
             }
           ]
         },
@@ -14331,21 +14341,21 @@
         },
         {
           "name": "A",
-          "hoursSeen": 70.44493458339956,
+          "hoursSeen": 70.44493458339954,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 70.44493458339956
+              "hoursSeen": 70.44493458339954
             }
           ]
         },
         {
           "name": "x.ercise",
-          "hoursSeen": 66.18232986681262,
+          "hoursSeen": 66.18232986681261,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 66.18232986681262
+              "hoursSeen": 66.18232986681261
             }
           ]
         },
@@ -14361,21 +14371,21 @@
         },
         {
           "name": "ยิ้ม",
-          "hoursSeen": 62.361609195402295,
+          "hoursSeen": 62.3616091954023,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 62.361609195402295
+              "hoursSeen": 62.3616091954023
             }
           ]
         },
         {
           "name": "047470",
-          "hoursSeen": 58.13639846743294,
+          "hoursSeen": 58.13639846743295,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 58.13639846743294
+              "hoursSeen": 58.13639846743295
             }
           ]
         },
@@ -14451,11 +14461,11 @@
         },
         {
           "name": "LAB",
-          "hoursSeen": 37.462758620689655,
+          "hoursSeen": 37.46275862068966,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 37.462758620689655
+              "hoursSeen": 37.46275862068966
             }
           ]
         },
@@ -14471,11 +14481,11 @@
         },
         {
           "name": "A'Cheer",
-          "hoursSeen": 36.294283188076285,
+          "hoursSeen": 36.29428318807629,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 36.294283188076285
+              "hoursSeen": 36.29428318807629
             }
           ]
         },
@@ -14501,11 +14511,11 @@
         },
         {
           "name": "AemIT",
-          "hoursSeen": 32.580226727295695,
+          "hoursSeen": 32.58022672729569,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 32.580226727295695
+              "hoursSeen": 32.58022672729569
             }
           ]
         },
@@ -14561,11 +14571,11 @@
         },
         {
           "name": "mr_tawan",
-          "hoursSeen": 29.099999999999998,
+          "hoursSeen": 29.100000000000005,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 29.099999999999998
+              "hoursSeen": 29.100000000000005
             }
           ]
         },
@@ -14591,11 +14601,11 @@
         },
         {
           "name": "nongfox",
-          "hoursSeen": 26.169578544061302,
+          "hoursSeen": 26.16957854406131,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 26.169578544061302
+              "hoursSeen": 26.16957854406131
             }
           ]
         },
@@ -14611,11 +14621,11 @@
         },
         {
           "name": "BeLL",
-          "hoursSeen": 25.653333333333332,
+          "hoursSeen": 25.653333333333336,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 25.653333333333332
+              "hoursSeen": 25.653333333333336
             }
           ]
         },
@@ -14641,11 +14651,11 @@
         },
         {
           "name": "Quest229",
-          "hoursSeen": 24.800000000000004,
+          "hoursSeen": 24.8,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 24.800000000000004
+              "hoursSeen": 24.8
             }
           ]
         },
@@ -14661,11 +14671,11 @@
         },
         {
           "name": "Kan",
-          "hoursSeen": 23.76059113300493,
+          "hoursSeen": 23.760591133004922,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 23.76059113300493
+              "hoursSeen": 23.760591133004922
             }
           ]
         },
@@ -14741,11 +14751,11 @@
         },
         {
           "name": "ดอเลาะห์  ลอมาเย",
-          "hoursSeen": 21.667816091954023,
+          "hoursSeen": 21.667816091954027,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 21.667816091954023
+              "hoursSeen": 21.667816091954027
             }
           ]
         },
@@ -14761,11 +14771,11 @@
         },
         {
           "name": "Nick",
-          "hoursSeen": 20.945210727969346,
+          "hoursSeen": 20.94521072796935,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.945210727969346
+              "hoursSeen": 20.94521072796935
             }
           ]
         },
@@ -14791,21 +14801,21 @@
         },
         {
           "name": "ผู้เฒ่าเต่า",
-          "hoursSeen": 20.400000000000002,
+          "hoursSeen": 20.4,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.400000000000002
+              "hoursSeen": 20.4
             }
           ]
         },
         {
           "name": "! ผู้จัดการ•^•",
-          "hoursSeen": 20.373333333333335,
+          "hoursSeen": 20.373333333333328,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 20.373333333333335
+              "hoursSeen": 20.373333333333328
             }
           ]
         },
@@ -14831,11 +14841,11 @@
         },
         {
           "name": "NongFoxz eieiei",
-          "hoursSeen": 17.666666666666668,
+          "hoursSeen": 17.66666666666667,
           "servers": [
             {
               "category": "mjth",
-              "hoursSeen": 17.666666666666668
+              "hoursSeen": 17.66666666666667
             }
           ]
         },
